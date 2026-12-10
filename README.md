@@ -71,4 +71,9 @@ Translation workflow: `python tools/todo.py` writes batches to `work/todo/`. Tra
 `work/TRANSLATOR.md`, checked by `tools/check_done.py` and `tools/align_check.py`). The story review pass writes
 `work/done/story-N-edit.json` (checked by `tools/check_edit.py`). `python tools/merge.py` merges everything.
 
+In-game test before a release, without the launcher: `tools	est\wtest.ps1 backup | install | run | status | steam |
+restore`. It places the pack's files by hand, after checking them against the zip, and starts `WCMQ.exe -tirgumim_he`
+with the proxy log on. It also checks that a Steam start without the argument is English. Then it removes everything
+and puts the save folder and settings back. Turn Steam Cloud off for the game first.
+
 Tools used: UnityPy, fontTools, numpy, pefile (PyPI), Rust + MSVC for the proxy.
