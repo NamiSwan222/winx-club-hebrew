@@ -1,0 +1,19 @@
+{
+  "packId": "winx-club-he",
+  "gameId": "winx-club",
+  "version": "1.0.0",
+  "title": "Winx Club – Moonlight Quest – עברית",
+  "authors": ["Tirgumim"],
+  "engine": "unity",
+  "requiresAccount": false,
+  "allowUnknownGameVersion": true,
+  "activation": {"mode": "args", "exe": "WCMQ.exe", "args": ["-tirgumim_he"], "via": "steam"},
+  "filesDir": "../work/pack/files",
+  "patches": [
+    { "path": "WCMQ_Data/StreamingAssets/Localization/loc.bytes", "patched": "../work/build/loc.bytes", "output": "tirgumim/he/loc.bytes" },
+    { "path": "WCMQ_Data/il2cpp_data/Metadata/global-metadata.dat", "patched": "../work/build/global-metadata.dat", "output": "tirgumim/he/global-metadata.dat" },
+    { "path": "WCMQ_Data/resources.assets", "patched": "../work/build/resources.assets", "output": "tirgumim/he/resources.assets" },
+    { "path": "WCMQ_Data/sharedassets0.assets", "patched": "../work/build/sharedassets0.assets", "output": "tirgumim/he/sharedassets0.assets" },
+    { "path": "WCMQ_Data/level0", "patched": "../work/build/level0", "output": "tirgumim/he/level0" }
+  ]
+}

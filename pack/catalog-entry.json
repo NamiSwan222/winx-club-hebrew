@@ -1,0 +1,15 @@
+{
+  "id": "winx-club",
+  "name": "Winx Club - Moonlight Quest",
+  "nameHe": "מועדון ווינקס – מסע אור הירח",
+  "engine": "unity",
+  "aboutHe": "תרגום מלא לעברית: כל הדיאלוגים והסצנות, המשימות ומשימות הצד, התפריטים, ההדרכות, המיני-משחקים, הזירה ומירוץ רוכבי הרוח, עם גופן עברי וכתיבה מימין לשמאל. העברית פעילה רק כשמפעילים את המשחק מהמשגר; הפעלה מ-Steam נשארת באנגלית.",
+  "detect": {
+    "steamAppId": "5189950",
+    "epicAppName": null,
+    "markerFile": "WCMQ.exe",
+    "processNames": ["WCMQ.exe"]
+  },
+  "pack": { "tag": "winx-club-*", "asset": "winx-club-he-*.zip" },
+  "requires": []
+}
